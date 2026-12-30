@@ -11,4 +11,5 @@ public/
 quartz/
 .quartz/
 .codex/
+.agents/
 AGENTS.md
