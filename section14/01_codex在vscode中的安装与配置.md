@@ -21,7 +21,7 @@ tags:
 ## 前置条件
 
 - 已安装 VS Code（参考 [section1/02](../section1/02_vscode安装与配置.md)）。
-- 已了解订阅方案（参考 [00_多模型agent总览与订阅说明](00_多模型agent总览与订阅说明.md)）。
+- 已了解订阅方案（参考 [00_codex总览与订阅说明](00_codex总览与订阅说明.md)）。
 - 已准备好**任一**凭据：
   - ChatGPT 订阅账号（Plus / Pro 等）；或
   - OpenAI 平台 API Key（`sk-...`）。
@@ -48,7 +48,7 @@ OpenAI Codex 是 OpenAI 推出的 **Agent 化编程工具**，覆盖 CLI、IDE �
 
 ## 第 2 步：选择鉴权方式
 
-> Codex 的配置（`~/.codex/` 下的 `config.toml`、`auth.json`、`.env`）属于**通用设置层**，对 CLI、VS Code 扩展、Codex Cloud / 桌面端**全部生效**——这与 Claude 的 `~/.claude/` 通用设置（见 [01_claude_code在vscode中的安装与配置](01_claude_code在vscode中的安装与配置.md) 第 2 步）一一对应，换工具无需重新配置。
+> Codex 的配置（`~/.codex/` 下的 `config.toml`、`auth.json`、`.env`）属于**通用设置层**，对 CLI、VS Code 扩展、Codex Cloud / 桌面端**全部生效**——这与 Claude 的 `~/.claude/` 通用设置（见 [section13/01](../section13/01_claude_code在vscode中的安装与配置.md) 第 2 步）一一对应，换工具无需重新配置。
 
 | 方式             | 适合场景         | 关键配置                                          |
 | :--------------- | :--------------- | :------------------------------------------------ |
@@ -154,7 +154,7 @@ sandbox = "elevated"
 
 ## 第 4 步：配置代理（受限网络）
 
-在 `~/.codex/.env` 中配置代理变量：
+在 `~/.codex/.env` 中配置代理变量（完整代理与网关接入见 [02_codex网络代理与第三方网关接入](02_codex网络代理与第三方网关接入.md)）：
 
 ```env
 https_proxy="http://127.0.0.1:1081"
@@ -164,7 +164,7 @@ all_proxy="socks5://127.0.0.1:1080"
 
 ## 第 5 步：验证安装
 
-1. 打开任意一个文件（如 `section13/00_多模型agent总览与订阅说明.md`）。
+1. 打开任意一个文件（如 `section14/00_codex总览与订阅说明.md`）。
 2. 打开 Codex 面板，输入 `你好，请介绍你自己`。
 3. 如果正确应答，说明安装成功。
 4. 尝试让它创建一个小脚本，观察其自主执行过程。
@@ -178,7 +178,7 @@ A：`env_key` 读取的是进程环境变量。请在 `~/.codex/.env` 或系统�
 A：取决于你的网关/端点支持的协议。通用 OpenAI 兼容网关一般支持 `chat` 或 `responses`；不确定时先用 `chat`（chat/completions）兜底，再验证网关文档。
 
 **Q：Codex 用量很快耗尽？**
-A：Codex 用量按 5 小时滚动窗口 + 每周上限计量（2026-04 起为 token 对齐信用额度）。重度使用建议升级到 Pro 5x / 20x，或使用 API Key 按量计费。
+A：ChatGPT 与 Codex 在 Pro（以及 Business Standard / Premium）上共享用量：Pro 三档为每周额度、无 5 小时限制；Plus 为 5 小时 + 每周限额（共享额度正逐步向 Plus 推送）。Pro 分 Pro 100 / Pro 200 / Pro 500（\$100 / \$200 / \$500 每月），额度依次增加，重度使用可升档，或使用 API Key 按量计费（详见 [00_codex总览与订阅说明](00_codex总览与订阅说明.md)）。
 
 **Q：扩展里能看到模型但调用失败？**
 A：网关列出模型不代表该 endpoint 可用。用目标 endpoint 单独做最小请求测试（见 [section10/01](../section10/01_接口模式选择与排错.md)）。

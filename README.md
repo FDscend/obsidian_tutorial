@@ -29,7 +29,8 @@ tags:
 7. 💳 **AI 订阅与账号** — 搞懂 AI 服务的计费模式，注册账号并配置 2FA，打通支付渠道，并学会在官方 / 聚合 / 中转之间做选择（[section9](section9/)）。
 8. 🤖 **Agent 基础** — 掌握 Agent 的接口知识（Base URL / API Key / 协议）与常用运行环境（Python、Node.js、Git Bash、PowerShell 7、ripgrep）（[section10](section10/)）。
 9. 🤖 **AI 辅助** — 掌握 VS Code Copilot 的基础知识（[section11](section11/)）与实战案例（[section12](section12/)：prompt、skill、mcp）。
-10. 🔌 **多模型接入** — 在 VS Code 中接入 Claude Code 与 OpenAI Codex（[section13](section13/)），掌握订阅、代理与网关配置。
+10. ⚡ **Claude Code** — 在 VS Code 中接入 Claude Code（[section13](section13/)），掌握 Claude 订阅、安装配置、代理与网关。
+11. 🧩 **OpenAI Codex** — 在 VS Code 中接入 OpenAI Codex（[section14](section14/)），掌握 ChatGPT 订阅、安装配置、代理与网关。
 
 > 📌 课程章节顺序：**先环境，后内容**。确保工具渲染正常再进入写作与进阶章节。
 
@@ -74,7 +75,8 @@ git clone https://github.com/FDscend/obsidian_tutorial.git
 - **想了解 Agent 接口知识与运行环境** → 查看 [section10](section10/)（Agent 基础）
 - **想用 AI 辅助写作/编码（知识）** → 查看 [section11](section11/)（Copilot 基础）
 - **想用 AI 辅助写作/编码（实战）** → 查看 [section12](section12/)（Copilot 实战案例）
-- **想接入 Claude Code / Codex 多模型 Agent** → 查看 [section13](section13/)（订阅、代理、网关、接口模式）
+- **想接入 Claude Code** → 查看 [section13](section13/)（Claude 订阅、安装配置、代理、网关）
+- **想接入 OpenAI Codex** → 查看 [section14](section14/)（ChatGPT 订阅、安装配置、代理、网关）
 
 ---
 
@@ -95,7 +97,8 @@ git clone https://github.com/FDscend/obsidian_tutorial.git
 | **→ section10** | **Agent 基础（接口知识 + 运行环境）**    | **✅ 完成** |
 | **→ section11** | **VS Code Copilot 基础**                 | **✅ 完成** |
 | **→ section12** | **Copilot 实战案例**                     | **✅ 完成** |
-| **→ section13** | **Claude Code 与 Codex 多模型接入**      | **✅ 完成** |
+| **→ section13** | **Claude Code**                          | **✅ 完成** |
+| **→ section14** | **OpenAI Codex**                         | **✅ 完成** |
 | **→ 附录**      | **术语表 / FAQ / 快捷键 / 更新日志**     | **✅ 完成** |
 
 ---
