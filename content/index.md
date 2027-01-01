@@ -93,12 +93,17 @@ description: "从零开始的 Obsidian 笔记与发布教程"
 - [[section12/03_copilot案例_skill制作与安装|Copilot 案例：Skill 制作与安装]]
 - [[section12/04_开源skill检索与接入|开源 Skill 检索与接入]]
 
-### Claude Code 与 Codex
+### Claude Code
 
-- [[section13/00_多模型agent总览与订阅说明|多模型 Agent 总览与订阅说明]]
-- [[section13/01_claude_code在vscode中的安装与配置|Claude Code 安装与配置]]
-- [[section13/02_codex在vscode中的安装与配置|Codex 安装与配置]]
-- [[section13/03_网络代理与第三方网关接入|网络代理与第三方网关接入]]
+- [[section13/00_claude_code总览与订阅说明|Claude Code 总览与订阅说明]]
+- [[section13/01_claude_code在vscode中的安装与配置|Claude Code 在 VS Code 中的安装与配置]]
+- [[section13/02_claude_code网络代理与第三方网关接入|Claude Code 网络代理与第三方网关接入]]
+
+### OpenAI Codex
+
+- [[section14/00_codex总览与订阅说明|OpenAI Codex 总览与订阅说明]]
+- [[section14/01_codex在vscode中的安装与配置|Codex 在 VS Code 中的安装与配置]]
+- [[section14/02_codex网络代理与第三方网关接入|Codex 网络代理与第三方网关接入]]
 
 ### 附录
 
