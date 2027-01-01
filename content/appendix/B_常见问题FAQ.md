@@ -420,37 +420,25 @@ Copilot 本身不支持自定义 API。如需接入其他 AI 服务，有两种�
 
 ---
 
-## Claude Code 与 Codex（section13）
+## Claude Code（section13）
 
 ### Q：Claude Code 有哪些订阅方案？
 
 Claude 官方提供以下方案：
 
 - **Free**：\$0/月，不含 Claude Code。
-- **Pro**：\$20/月（年付约 \$17/月），包含 Claude Code。
-- **Max 5x**：\$100/月，5x Pro 用量。
-- **Max 20x**：\$200/月，20x Pro 用量。
-- **Team Standard**：约 \$20–25/座/月，**不含 Claude Code**。
-- **Team Premium**：约 \$100–125/座/月，**包含 Claude Code**，5 座起。
-- **Enterprise**：联系销售。
+- **Pro**：\$20/月（年付 \$200 一次性支付，约 \$17/月），包含 Claude Code，有 5 小时会话限额 + 每周限额。
+- **Max**：\$100/月，5x Pro 用量（每 5 小时和每周），含每月 \$100 Claude Platform API 额度。
+- **Ultra**：\$200/月（原 Max 20x），10x Pro 每周用量；验证账户无 5 小时限制，含每月 \$200 API 额度。
+- **Team Standard**：\$25/席/月（年付 \$20/席/月），2 席起，**包含 Claude Code**，每 5 小时会话额度为 1.25x Pro，每席含 \$20/月 API 额度（池化，上限 \$500/月）。
+- **Team Premium**：\$125/席/月（年付 \$100/席/月），**包含 Claude Code**，每 5 小时会话额度为 6.25x Pro，每席含 \$100/月 API 额度（池化，上限 \$500/月）。
+- **Enterprise**：联系销售；按年计费，席位费只含访问，用量另按 API 标准价计费（自购 20 席起，销售协助 50 席起）。
 
-> 详情见 [section13/00](../section13/00_多模型agent总览与订阅说明.md)。
-
-### Q：Codex 有独立的订阅套餐吗？
-
-**没有**。Codex 的用量包含在所有 ChatGPT 套餐中：Free（\$0）、Go（\$8）、Plus（\$20）、Pro 5x（\$100）、Pro 20x（\$200）、Business（约 \$20–25/座）、Enterprise（联系销售）。
-
-> 详情见 [section13/00](../section13/00_多模型agent总览与订阅说明.md)。
+> 详情见 [section13/00](../section13/00_claude_code总览与订阅说明.md)（2027-01-01 数据快照）。
 
 ### Q：Claude Code 报"当前订阅不含 Claude Code"？
 
-确认你的套餐是 **Pro / Max / Team Premium / Enterprise**。Free 与 Team Standard 不含 Claude Code。
-
-### Q：Codex 报"找不到环境变量 OPENAI_API_KEY"？
-
-`config.toml` 里的 `env_key` 读取的是**进程环境变量**。除了 `~/.codex/auth.json`，还需在 `~/.codex/.env` 或系统环境变量中提供同名 Key。
-
-> 详见 [section13/02](../section13/02_codex在vscode中的安装与配置.md)。
+确认你的套餐是 **Pro / Max / Ultra / Team / Enterprise**（Team 的 Standard 与 Premium 席位都包含 Claude Code）。只有 **Free** 不含 Claude Code；如果已付费但仍报错，先确认扩展登录的是对应账号。
 
 ### Q：`ANTHROPIC_BASE_URL` 该填域名根还是 `/v1`？
 
@@ -466,6 +454,37 @@ Claude 配置分两层：
 长期使用推荐**通用设置**，一次配置到处复用；项目级覆盖用户级，`settings.local.json` 含 Key 时不要提交。
 
 > 详见 [section13/01](../section13/01_claude_code在vscode中的安装与配置.md) 第 2 步。
+
+---
+
+## OpenAI Codex（section14）
+
+### Q：Codex 有独立的订阅套餐吗？
+
+**没有**。Codex 的用量包含在所有 ChatGPT 套餐中，ChatGPT 与 Codex 在 Pro 与 Business 上共享用量：
+
+- **Free**（\$0/月）：Codex 有限试用（桌面端）。
+- **Go**（\$8/月）：比 Free 更多用量，但 Codex 仍为有限试用，且套餐可能含广告。
+- **Plus**（\$20/月）：可较完整使用 Codex，ChatGPT 与 Codex 共享 5 小时 + 每周限额（共享额度正逐步向 Plus 推送）。
+- **Pro 100 / Pro 200 / Pro 500**（\$100 / \$200 / \$500 每月）：三档均为共享每周额度、无 5 小时限制；档位越高周额度越大，Ultrafast 可用模型越多，分别含 \$100 / \$200 / \$500 月度 API credits。
+- **Business**：Standard \$25/席/月（年付 \$20）、Premium \$125/席/月（年付 \$100）；两者都包含 ChatGPT + Codex；Standard 有 5 小时 + 每周限额，Premium 仅有更高的每周限额。
+- **Enterprise / Edu**：联系销售定制报价，支持 credit-based 或 token-based 计费。
+
+> 详情见 [section14/00](../section14/00_codex总览与订阅说明.md)（2027-01-01 数据快照）。
+
+### Q：Codex 报"找不到环境变量 OPENAI_API_KEY"？
+
+`config.toml` 里的 `env_key` 读取的是**进程环境变量**。除了 `~/.codex/auth.json`，还需在 `~/.codex/.env` 或系统环境变量中提供同名 Key。
+
+> 详见 [section14/01](../section14/01_codex在vscode中的安装与配置.md)。
+
+### Q：Codex 自定义 Provider 的 `wire_api` 怎么选？
+
+取决于你的网关/端点支持的协议。通用 OpenAI 兼容网关一般支持 `chat` 或 `responses`；不确定时先用 `chat`（chat/completions）兜底，再验证网关文档。
+
+---
+
+## Agent 接口与网关通用（section10 / section13 / section14）
 
 ### Q：`/v1/chat/completions`、`/v1/responses`、`/v1/messages` 怎么选？
 

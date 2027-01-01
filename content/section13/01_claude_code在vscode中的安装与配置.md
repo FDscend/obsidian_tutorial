@@ -21,9 +21,9 @@ tags:
 ## 前置条件
 
 - 已安装 VS Code（参考 [section1/02](../section1/02_vscode安装与配置.md)）。
-- 已了解订阅方案（参考 [00_多模型agent总览与订阅说明](00_多模型agent总览与订阅说明.md)）。
+- 已了解订阅方案（参考 [00_claude_code总览与订阅说明](00_claude_code总览与订阅说明.md)）。
 - 已准备好以下**任一**凭据：
-  - Claude Pro / Max 订阅账号；或
+  - Claude Pro / Max / Ultra 订阅账号（或 Team / Enterprise 席位）；或
   - Anthropic 平台 API Key；或
   - 第三方网关的 Base URL + Key。
 
@@ -57,7 +57,7 @@ Claude 的配置分为两层：
 | **VS Code 设置**    | VS Code `settings.json` 的 `claudeCode.env`         | 仅 VS Code 内的 Claude Code                   | 只想在 VS Code 里用、快速验证 |
 | **Claude 通用设置** | `~/.claude/` 与项目 `.claude/` 下的 `settings.json` | **Claude Code / CLI / 独立桌面程序** 全部生效 | 长期使用、跨工具复用          |
 
-> 💡 **推荐优先用通用设置**：一次配置，到处复用。后续改用终端 CLI 或独立桌面程序时**无需重新设置**——这与 Codex 走 `~/.codex/` 通用设置的理念一致。
+> 💡 **推荐优先用通用设置**：一次配置，到处复用。后续改用终端 CLI 或独立桌面程序时**无需重新设置**——这与 Codex 走 `~/.codex/` 通用设置的理念一致（见 [section14/01](../section14/01_codex在vscode中的安装与配置.md)）。
 
 ### 通用设置的文件层级
 
@@ -118,7 +118,7 @@ Claude Code 支持三种鉴权方式，按你的场景选择其一。下面以 *
 
 | 方式             | 适合场景             | 关键配置                                                          |
 | :--------------- | :------------------- | :---------------------------------------------------------------- |
-| **官方订阅登录** | 日常个人使用         | 首次打开扩展，按提示登录 Claude 账号（Pro/Max 套餐）              |
+| **官方订阅登录** | 日常个人使用         | 首次打开扩展，按提示登录 Claude 账号（Pro / Max / Ultra / Team / Enterprise 套餐） |
 | **API Key**      | 按量计费、自动化     | 环境变量 `ANTHROPIC_API_KEY`                                      |
 | **第三方网关**   | 国内直连、多模型切换 | `ANTHROPIC_BASE_URL` + `ANTHROPIC_API_KEY`/`ANTHROPIC_AUTH_TOKEN` |
 
@@ -169,7 +169,7 @@ Claude Code 支持三种鉴权方式，按你的场景选择其一。下面以 *
 
 - **`ANTHROPIC_AUTH_TOKEN` 只在网关明确要求时使用**；通用兼容场景更常见的是 `ANTHROPIC_API_KEY`，两者不要同时混用。
 - 如果文档说明"会自动补 `/v1/messages`"，则 `ANTHROPIC_BASE_URL` 填**域名根**（如 `https://api.example.com`）；否则按网关文档为准。建议用抓包或日志确认最终请求 URL，避免路径重复。
-- 网关接入的完整检查清单见 [03_网络代理与第三方网关接入](03_网络代理与第三方网关接入.md)。
+- 网关接入的完整检查清单见 [02_claude_code网络代理与第三方网关接入](02_claude_code网络代理与第三方网关接入.md)。
 
 ## 第 4 步：配置代理（受限网络）
 
@@ -201,7 +201,7 @@ Claude Code 支持三种鉴权方式，按你的场景选择其一。下面以 *
 
 ## 第 5 步：验证安装
 
-1. 打开任意一个文件（如 `section13/00_多模型agent总览与订阅说明.md`）。
+1. 打开任意一个文件（如 `section13/00_claude_code总览与订阅说明.md`）。
 2. 打开 Claude Code 面板，输入 `你好，请介绍你自己`。
 3. 如果正确应答，说明安装成功。
 4. 输入 `/status` 可查看当前订阅档位与用量额度。
@@ -221,7 +221,7 @@ Claude Code 支持三种鉴权方式，按你的场景选择其一。下面以 *
 ## 常见问题
 
 **Q：登录后提示"当前订阅不含 Claude Code"？**
-A：确认你的套餐是 Pro / Max / Team Premium / Enterprise（Free 与 Team Standard 不含 Claude Code）。如果是新注册的 Pro 账号而遇到问题，可参考订阅章节的 2026 年动态说明。
+A：确认你的套餐是 Pro / Max / Ultra / Team（Standard 或 Premium 均可）/ Enterprise；Free 不含 Claude Code。Team 的所有席位（包括 Standard）都包含 Claude Code。如果是新注册的 Pro 账号而遇到问题，可参考订阅章节的说明。
 
 **Q：`ANTHROPIC_API_KEY` 与 `ANTHROPIC_AUTH_TOKEN` 该用哪个？**
 A：以网关文档为准。默认用 `ANTHROPIC_API_KEY`；只有网关明确要求 `ANTHROPIC_AUTH_TOKEN` 时才替换，两者不要混用。

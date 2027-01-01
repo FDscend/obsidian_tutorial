@@ -6,6 +6,37 @@ tags:
 
 # 更新日志
 
+## 2027-01-01 (第 19 次)
+
+### 变更
+
+- 按 2027-01-01 官方页面与帮助中心快照，更新 Claude（Anthropic）与 ChatGPT / Codex（OpenAI）的订阅方案、价格、限额与额度说明。
+- **section13/00_claude_code总览与订阅说明.md**：
+  - 个人方案改为 **Free / Pro / Max / Ultra**：Max 5x 已简称 Max（\$100/月，5x Pro 用量）；Max 20x 已更名 Ultra（\$200/月，10x Pro 每周用量、验证账户无 5 小时限制）；Pro 为 \$20/月（年付 \$200，约 \$17/月）。
+  - 修正 Team 方案：Team Standard \$25/席/月（年付 \$20）与 Team Premium \$125/席/月（年付 \$100）**均包含 Claude Code**，最少 2 席；用量与月度 API 额度同步更新（Standard \$20/席、Premium \$100/席，池化上限 \$500/月）。
+  - 移除已失效的“Agent SDK 信用额度”说明，改为 **Claude Platform 月度 API 额度**（仅 Max / Ultra / Team，不适用于交互式 Claude Code）；补充 Enterprise 按年计费、席位费 + API 用量另计与席位起订量说明。
+  - 内置“数据快照：2027-01-01”与官方参考来源。
+- **section14/00_codex总览与订阅说明.md**：
+  - 个人方案更新为 **Free / Go / Plus / Pro 100 / Pro 200 / Pro 500**：Pro 三档为 \$100 / \$200 / \$500 每月，均含 ChatGPT + Codex 共享周额度、无 5 小时限制，档位越高额度与 Ultrafast 模型范围越大，分别含 \$100 / \$200 / \$500 月度 API credits。
+  - Business 更新为 **Standard / Premium** 两类席位：Standard \$25/席/月（年付 \$20）、Premium \$125/席/月（年付 \$100）；共享用量、工作区 credits、月度 API credits 与 Seat 级限额同步更新。
+  - 补充 Enterprise / Edu 定制合同、credit-based / token-based 计费说明，以及 2027-01-01 官方参考来源。
+- **section13/01**、**section14/01**、**appendix/B_常见问题FAQ.md**：同步套餐名称、订阅方案问答与 Codex 用量耗尽说明，移除过时的 Pro 5x / Pro 20x、Team Standard 不含 Claude Code、Agent SDK 信用额度等表述。
+- **.doc/教程项目总规划.md**：记录本次数据更新。
+
+---
+
+## 2026-12-30 (第 18 次)
+
+### 变更
+
+- 章节拆分：原 `section13/`（Claude Code 与 Codex 多模型接入）拆分为 **section13（Claude Code）** 与 **section14（OpenAI Codex）** 两章。
+- **section13/**（Claude Code）：`00_claude_code总览与订阅说明.md`、`01_claude_code在vscode中的安装与配置.md`、`02_claude_code网络代理与第三方网关接入.md`。
+- **section14/**（OpenAI Codex）：`00_codex总览与订阅说明.md`、`01_codex在vscode中的安装与配置.md`、`02_codex网络代理与第三方网关接入.md`。原 `00` 与 `03` 中的 Codex 订阅、代理与 Provider 内容迁入本节。
+- 同步更新 `README.md`、section0 导读 / 学习路径、课程地图（`section5/01` 与 `教程课程地图.canvas`）、Bases 示例、Quartz 部署教程与 `sync-main-to-v5.yml`、FAQ、总规划与全库交叉链接。
+- 精简总览：删除 section13/00 与 section14/00 的“与其他 Agent 工具的定位”跨章节对比小节，并移除学习目标与前置条件中的对应提示。
+
+---
+
 ## 2026-12-30 (第 17 次)
 
 ### 变更

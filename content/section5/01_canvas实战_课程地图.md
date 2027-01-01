@@ -89,7 +89,12 @@ tags:
                        │
               ┌────────▼────────┐
               │section13:       │
-              │Claude/Codex     │
+              │Claude Code      │
+              └────────┬────────┘
+                       │
+              ┌────────▼────────┐
+              │section14:       │
+              │Codex            │
               └────────┬────────┘
                        │
               ┌────────▼────────┐
@@ -143,7 +148,8 @@ tags:
 | section10 | Agent 基础（接口 + 环境）     | ✅ 完成  |
 | section11 | VS Code Copilot 基础          | ✅ 完成  |
 | section12 | Copilot 实战案例              | ✅ 完成  |
-| section13 | Claude Code 与 Codex          | ✅ 完成  |
+| section13 | Claude Code                   | ✅ 完成  |
+| section14 | OpenAI Codex                  | ✅ 完成  |
 | 附录      | 术语表 / FAQ / 更新日志       | ✅ 完成  |
 
 ### 第 4 步：添加链接跳转
@@ -185,6 +191,7 @@ tags:
 | section10 | section11 | 前置 | 🔵 蓝色  |
 | section11 | section12 | 前置 | 🔵 蓝色  |
 | section10 | section13 | 前置 | 🔵 蓝色  |
+| section10 | section14 | 前置 | 🔵 蓝色  |
 
 连接线设置建议：
 
@@ -210,7 +217,7 @@ tags:
 
 **M3 Copilot 体系组：**
 
-- 包含：section8, section9, section10, section11, section12, section13
+- 包含：section8, section9, section10, section11, section12, section13, section14
 - 组标签：`🤖 M3：Copilot 体系`
 - 颜色：紫色半透明
 
@@ -244,7 +251,7 @@ tags:
 1. 在 Obsidian 中打开本仓库 Vault。
 2. 在文件列表中点击 `section5/教程课程地图.canvas`。
 3. 你将看到一张完整的交互式课程地图，包含：
-   - 全部 11 个章节卡片（含状态色标）。
+   - 全部 15 个章节卡片（含状态色标）。
    - 蓝色箭头连接线表示前置依赖关系。
    - 三个里程碑分组（M1 / M2 / M3）。
    - 左上角的图例卡片。
@@ -347,7 +354,7 @@ A：最低建议写 `tags` 和 `status`。如果是团队协作，再增加 `own
 ## 验收清单
 
 - [ ] 在 Obsidian 中成功打开 `教程课程地图.canvas`
-- [ ] Canvas 包含所有 11 个章节卡片 + 图例
+- [ ] Canvas 包含所有 15 个章节卡片 + 图例
 - [ ] 每张卡片标题清晰，状态标识正确
 - [ ] 连接线正确反映章节依赖关系
 - [ ] 已创建三个里程碑分组（M1 / M2 / M3）

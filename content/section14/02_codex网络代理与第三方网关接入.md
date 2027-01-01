@@ -2,26 +2,26 @@
 tags:
   - tutorial
   - vscode
-  - claude
   - codex
+  - openai
   - proxy
   - gateway
   - api
 ---
 
-# 网络代理与第三方网关接入
+# Codex 网络代理与第三方网关接入
 
 ## 学习目标
 
 - 理解何时必须配置网络代理，以及进程级配置与全局配置的区别。
-- 掌握 Claude（通用设置 / VS Code 设置）与 Codex 的代理配置方法。
+- 掌握 Codex（`~/.codex/.env`）的代理配置方法。
 - 掌握第三方模型网关的接入三要素：Base URL、Key、模型名。
-- 掌握网关接入检查表，能快速定位接入失败原因。
+- 掌握 Codex 自定义 Provider 的写法与网关接入检查表。
 
 ## 前置条件
 
-- 已完成 [01_claude_code在vscode中的安装与配置](01_claude_code在vscode中的安装与配置.md) 与 [02_codex在vscode中的安装与配置](02_codex在vscode中的安装与配置.md)。
-- 已了解"官方订阅 / API Key / 第三方网关"三种模式（参考 [00_多模型agent总览与订阅说明](00_多模型agent总览与订阅说明.md)）。
+- 已完成 [01_codex在vscode中的安装与配置](01_codex在vscode中的安装与配置.md) 与 [00_codex总览与订阅说明](00_codex总览与订阅说明.md)。
+- 已了解"官方订阅 / API Key / 第三方网关"三种模式（参考 [00_codex总览与订阅说明](00_codex总览与订阅说明.md)）。
 
 ## 什么时候必须配代理
 
@@ -33,9 +33,9 @@ tags:
 
 ```mermaid
 flowchart LR
-  A[Agent/CLI<br/>Claude Code Codex] --> B[API Client Layer<br/>SDK or HTTP]
+  A[Agent/CLI<br/>Codex] --> B[API Client Layer<br/>SDK or HTTP]
   B --> C[Proxy or Gateway Layer<br/>HTTP Proxy SOCKS5 API Gateway]
-  C --> D[Provider API<br/>OpenAI Anthropic etc]
+  C --> D[Provider API<br/>OpenAI etc]
 ```
 
 分层价值：
@@ -43,78 +43,6 @@ flowchart LR
 - **可观测**：请求日志可统一收集。
 - **可切换**：改网关或改模型不影响业务流程。
 - **可控**：网络出口、ACL、限流、审计可统一执行。
-
-## Claude 侧代理配置
-
-Claude 的代理配置分两层（详见 [01_claude_code在vscode中的安装与配置](01_claude_code在vscode中的安装与配置.md) 第 2 步）。
-
-### 方式一：Claude 通用设置（推荐）
-
-写入 `~/.claude/settings.json`（用户级）或项目 `.claude/settings.json` 的 `env`，对 **CLI / 桌面端 / VS Code** 全部生效：
-
-```json
-{
-  "$schema": "https://json.schemastore.org/claude-code-settings.json",
-  "env": {
-    "HTTP_PROXY": "http://127.0.0.1:1081",
-    "HTTPS_PROXY": "http://127.0.0.1:1081",
-    "ALL_PROXY": "socks5://127.0.0.1:1080"
-  }
-}
-```
-
-### 方式二：VS Code 设置（仅 VS Code 内生效）
-
-在 VS Code `settings.json`（用户或工作区）中，通过 `claudeCode.env` 注入**进程内**环境变量（不污染全局 shell）：
-
-```json
-{
-  "claudeCode.env": {
-    "HTTP_PROXY": "http://127.0.0.1:1081",
-    "HTTPS_PROXY": "http://127.0.0.1:1081",
-    "ALL_PROXY": "socks5://127.0.0.1:1080"
-  }
-}
-```
-
-> `HTTPS_PROXY` 通常仍写 `http://proxy-host:port`（HTTP CONNECT 代理）；只有代理服务本身是 HTTPS 入口时才写 `https://...`。
-
-### Claude 完整参考配置（第三方网关 + 代理）
-
-通用设置版本（推荐，跨工具生效）：
-
-```json
-{
-  "$schema": "https://json.schemastore.org/claude-code-settings.json",
-  "env": {
-    "ANTHROPIC_BASE_URL": "https://direct-api.example.com",
-    "ANTHROPIC_API_KEY": "sk-xxx",
-    "HTTP_PROXY": "http://127.0.0.1:1081",
-    "HTTPS_PROXY": "http://127.0.0.1:1081",
-    "ALL_PROXY": "socks5://127.0.0.1:1080"
-  }
-}
-```
-
-仅 VS Code 内生效的等价写法：
-
-```json
-{
-  "claudeCode.env": {
-    "ANTHROPIC_BASE_URL": "https://direct-api.example.com",
-    "ANTHROPIC_API_KEY": "sk-xxx",
-    "HTTP_PROXY": "http://127.0.0.1:1081",
-    "HTTPS_PROXY": "http://127.0.0.1:1081",
-    "ALL_PROXY": "socks5://127.0.0.1:1080"
-  }
-}
-```
-
-三个细节提醒：
-
-- `ANTHROPIC_AUTH_TOKEN` 只有在你的网关明确要求该字段时使用；通用兼容场景更常见的是 `ANTHROPIC_API_KEY`。
-- `ANTHROPIC_BASE_URL` 的层级按网关文档来：如果文档说明"会自动补 `/v1/messages`"，填域名根即可。
-- JSON 必须严格合法（引号闭合、逗号位置正确）。
 
 ## Codex 侧代理配置
 
@@ -125,6 +53,8 @@ https_proxy="http://127.0.0.1:1081"
 http_proxy="http://127.0.0.1:1081"
 all_proxy="socks5://127.0.0.1:1080"
 ```
+
+> 在 VS Code 扩展中验证与排查的步骤见 [01_codex在vscode中的安装与配置](01_codex在vscode中的安装与配置.md)。
 
 ### Codex 免登录 + API Key 配置
 
@@ -171,23 +101,6 @@ MY_PROXY_API_KEY="sk-xxx"
 
 ## 参考配置片段（可按需改写）
 
-### Claude 全局配置（示意，通用设置版）
-
-写入 `~/.claude/settings.json`：
-
-```json
-{
-  "$schema": "https://json.schemastore.org/claude-code-settings.json",
-  "env": {
-    "ANTHROPIC_BASE_URL": "https://your-claude-gateway.example.com",
-    "ANTHROPIC_API_KEY": "sk-...",
-    "HTTP_PROXY": "http://127.0.0.1:1081",
-    "HTTPS_PROXY": "http://127.0.0.1:1081",
-    "ALL_PROXY": "socks5://127.0.0.1:1080"
-  }
-}
-```
-
 ### Codex Provider 配置（示意）
 
 ```toml
@@ -217,13 +130,13 @@ A：Key 错误、过期、权限不足或来源冲突。打印并核对实际生
 
 ## 练习任务
 
-1. 为本机配置一个 HTTP 代理，并分别验证 Claude Code 与 Codex 连通。
+1. 为本机配置一个 HTTP 代理，并验证 Codex 连通。
 2. 通过第三方网关接入一个模型，逐项完成网关接入检查表。
 3. 模拟一次"模型名写错"的报错，并按排查顺序定位。
 
 ## 验收清单
 
 - [ ] 能说出进程级代理配置与全局配置的区别及推荐做法。
-- [ ] 能正确配置 Claude 与 Codex 的代理变量。
-- [ ] 能独立完成一个第三方网关的接入并验证连通。
+- [ ] 能正确配置 Codex 的代理变量。
+- [ ] 能编写自定义 `model_provider` 并通过第三方网关验证连通。
 - [ ] 能按固定顺序排查网关接入问题。
