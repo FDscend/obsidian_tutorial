@@ -484,7 +484,29 @@ Claude 配置分两层：
 
 ---
 
-## Agent 接口与网关通用（section10 / section13 / section14）
+## Gemini 与 Google Antigravity（section15）
+
+### Q：Google AI Pro 订阅在 Gemini App、Antigravity、AI Studio 之间共享额度吗？
+
+**个人订阅下不共享**。一份个人 **Google AI Pro**（\$19.99/月）或 **Ultra** 订阅是账号级会员身份，但 Gemini App、Google Antigravity、Google AI Studio 与 Gemini CLI 各自维护独立的后端计量器——例如 Antigravity 的 5 小时额度用满后，Gemini App 与 AI Studio 仍可正常使用，合理分流能让同一份套餐发挥远超单一平台字面限额的价值。（注意：Antigravity 内部各客户端之间共享同一套配额；Google Workspace Team 团队套餐则属于组织共享配额体系，不适用个人版口径。）
+
+> 详情见 [section15/00](../section15/00_gemini与antigravity总览与订阅说明.md)（2027-01-02 数据快照）。
+
+### Q：Antigravity 需要像 Claude Code / Codex 那样手动配置代理环境变量吗？
+
+在 **Windows 和 macOS** 上，**Antigravity App 自 `v2.39.0`（2026-12-08）**、**Antigravity CLI（`agy`）自 `v1.5.25`（2026-12-05，推荐 `v1.6.2+`）**起，均已原生**自动识别并回退操作系统代理（System Proxy）**，只要系统代理正常开启通常开箱即用，无需手动写配置文件；**网页版（`antigravity.google.com`）**则直接复用浏览器代理。仅在 **Linux**、旧版本客户端、或遇到代理分流规则漏配 / 出口地区不支持时，才需要升级客户端、显式设置 `HTTP_PROXY` / `HTTPS_PROXY` / `NO_PROXY` 或切换出口地区节点。
+
+> 详见 [section15/02](../section15/02_antigravity网络代理与多接口接入.md)。
+
+### Q：Google AI Studio 的免费档（Free Tier）和付费档（Paid Tier）最大区别是什么？
+
+除了速率限制与旗舰模型范围外，最关键的红线是**数据隐私**：Free Tier 的输入与输出可能被 Google 用于改进产品；绑定结算升级到 Paid Tier 后，内容不再用于训练或改进 Google 产品。涉及私有代码或敏感资料时务必使用 Paid Tier 或企业条款环境。
+
+> 详见 [section15/01](../section15/01_antigravity与ai_studio安装与配置.md)。
+
+---
+
+## Agent 接口与网关通用（section10 / section13 / section14 / section15）
 
 ### Q：`/v1/chat/completions`、`/v1/responses`、`/v1/messages` 怎么选？
 

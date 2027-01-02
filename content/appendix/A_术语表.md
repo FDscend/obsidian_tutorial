@@ -125,6 +125,17 @@ tags:
 | **Tavily Search MCP**             | 专为 AI 优化的搜索 MCP 服务器，返回结构化结果（摘要+来源），支持中文搜索。                                           |
 | **Awesome Copilot**               | GitHub 官方维护的 Copilot 资源精选列表，包含 Instructions、Prompts、Custom Agents、Skills 示例。                     |
 
+## Gemini / Google Antigravity 相关
+
+| 术语 | 说明 |
+| :--- | :--- |
+| **Google Antigravity** | Google 推出的 AI-first Agent 开发平台，提供网页版（`antigravity.google.com`，含 Remote Agents 与 Remote Control）、桌面 App、独立 IDE、主流编辑器扩展、终端 CLI（`agy`）与 Python SDK，支持终端沙箱、内置浏览器子代理与 `.agents/` 自定义体系。 |
+| **Gemini 4（Hydrogen / Neon / Carbon）** | Google Antigravity 中的 Gemini 4 系列模型：Hydrogen 轻量高速、Neon 为主力推理与编程旗舰、Carbon 面向超长跨度架构与重型任务。 |
+| **Orchestrator** | Antigravity 的动态双模型协作模式，将复杂规划交给旗舰模型（如 Neon / Carbon）、日常代码编辑与测试交给高速模型（如 Hydrogen），兼顾质量与额度续航。 |
+| **Google AI Studio** | Google 面向开发者的网页实验场与 Gemini Developer API 管理控制台（`aistudio.google.com`），用于调试超长上下文、申请 `GEMINI_API_KEY` 与查看项目速率限额。 |
+| **BYOK（Bring Your Own Key）** | 在 Antigravity 个人账号下接入自己的 Google AI Studio API Key，使本地会话按 API 计费而不消耗订阅配额。 |
+| **System Proxy（系统代理）** | 操作系统级别的全局代理设置。Antigravity App（`v2.39.0+`）与 `agy` CLI（`v1.5.25+`）在 Windows / macOS 上会自动识别系统代理，无需额外手写代理环境变量。 |
+
 ## 项目协作相关
 
 | 术语                            | 说明                                                                                                           |

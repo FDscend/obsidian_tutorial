@@ -6,6 +6,21 @@ tags:
 
 # 更新日志
 
+## 2027-01-02 (第 20 次)
+
+### 新增
+
+- **section15/**：新增 **Gemini 与 Google Antigravity** 独立章节（参考 section13 / section14 三篇结构），共 3 个文档：
+  - **section15/00_gemini与antigravity总览与订阅说明.md**：Google Gemini 生态全景（Gemini App / Google Antigravity / Google AI Studio / Gemini CLI）、Antigravity 核心能力与 Gemini 4 模型家族（Hydrogen / Neon / Carbon / Orchestrator）、2027-01-02 个人订阅（Free / Google AI Plus / Pro / Ultra 5x & 20x）、团队与企业方案（Workspace Team Standard & Premium / Workspace PAYG / GCP Project PAYG / Gemini Enterprise）与 AI Studio Free / Paid Tier 计费对比，重点解析**个人订阅下多平台额度不共享**的实际超额价值与 Workspace 边界。
+  - **section15/01_antigravity与ai_studio安装与配置.md**：Antigravity 六种形态选型（含网页版 `antigravity.google.com` 的 Remote Agents / Remote Control、桌面 App / 官方 IDE 扩展 / 独立 IDE / `agy` CLI / Python SDK）、安装与登录、个人账号 BYOK（自带 AI Studio API Key）、模型与思考深度搭配、沙箱安全权限、`.agents/` 自定义体系，以及 Google AI Studio Playground、Key 管理与免费档隐私红线。
+  - **section15/02_antigravity网络代理与多接口接入.md**：结合官方更新日志核实 **System Proxy 自动识别**的起始版本（App `v2.39.0` / CLI `v1.5.25`–`v1.6.2`）、网页版免本地代理特性、Linux / VS Code 扩展代理补充、Google 地区可用性排坑，以及 Gemini 原生接口、官方 OpenAI 兼容端点、GCP Vertex AI 与第三方网关接入检查表。
+
+### 变更
+
+- 同步更新 `README.md`、`.github/workflows/sync-main-to-v5.yml`、section0 导读与学习路径、课程地图（`section5/01` 与 `教程课程地图.canvas`）、Bases 示例（`section6/01`）、Quartz 部署文档（`section8/03`、`section8/04`、`.doc/Quartz部署操作手册.md`）、`section9` / `section10` / `section13` / `section14` 交叉链接、附录术语表（`appendix/A`）、FAQ（`appendix/B`）与 `.doc/教程项目总规划.md`。
+
+---
+
 ## 2027-01-01 (第 19 次)
 
 ### 变更
