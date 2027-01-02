@@ -31,6 +31,7 @@ tags:
 9. 🤖 **AI 辅助** — 掌握 VS Code Copilot 的基础知识（[section11](section11/)）与实战案例（[section12](section12/)：prompt、skill、mcp）。
 10. ⚡ **Claude Code** — 在 VS Code 中接入 Claude Code（[section13](section13/)），掌握 Claude 订阅、安装配置、代理与网关。
 11. 🧩 **OpenAI Codex** — 在 VS Code 中接入 OpenAI Codex（[section14](section14/)），掌握 ChatGPT 订阅、安装配置、代理与网关。
+12. 🌌 **Gemini 与 Google Antigravity** — 掌握 Gemini 生态、Google Antigravity 与 AI Studio（[section15](section15/)），涵盖订阅与多平台独立额度、安装配置、System Proxy 自动识别与多接口接入。
 
 > 📌 课程章节顺序：**先环境，后内容**。确保工具渲染正常再进入写作与进阶章节。
 
@@ -77,6 +78,7 @@ git clone https://github.com/FDscend/obsidian_tutorial.git
 - **想用 AI 辅助写作/编码（实战）** → 查看 [section12](section12/)（Copilot 实战案例）
 - **想接入 Claude Code** → 查看 [section13](section13/)（Claude 订阅、安装配置、代理、网关）
 - **想接入 OpenAI Codex** → 查看 [section14](section14/)（ChatGPT 订阅、安装配置、代理、网关）
+- **想用 Gemini / Antigravity / AI Studio** → 查看 [section15](section15/)（Google AI 订阅、多平台独立额度、安装配置、System Proxy 与多接口）
 
 ---
 
@@ -99,6 +101,7 @@ git clone https://github.com/FDscend/obsidian_tutorial.git
 | **→ section12** | **Copilot 实战案例**                     | **✅ 完成** |
 | **→ section13** | **Claude Code**                          | **✅ 完成** |
 | **→ section14** | **OpenAI Codex**                         | **✅ 完成** |
+| **→ section15** | **Gemini 与 Google Antigravity**         | **✅ 完成** |
 | **→ 附录**      | **术语表 / FAQ / 快捷键 / 更新日志**     | **✅ 完成** |
 
 ---

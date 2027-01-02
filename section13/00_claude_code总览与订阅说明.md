@@ -109,7 +109,7 @@ Claude Code 是 Anthropic 推出的 **Agent 化编程工具**，是目前最主�
 | 01   | Claude Code 安装与配置       | VS Code 扩展、两层配置（VS Code / `~/.claude/`）、三种鉴权方式 |
 | 02   | Claude Code 网络代理与网关   | Claude 侧代理配置、第三方网关接入                              |
 
-> OpenAI Codex 已独立为 [section14](../section14/)。接口模式选择与排错（三类协议对比、错误矩阵、排查顺序）见 [section10/01](../section10/01_接口模式选择与排错.md)。
+> OpenAI Codex 见 [section14](../section14/)，Gemini 与 Google Antigravity 见 [section15](../section15/)。接口模式选择与排错（三类协议对比、错误矩阵、排查顺序）见 [section10/01](../section10/01_接口模式选择与排错.md)。
 
 ## 练习任务
 

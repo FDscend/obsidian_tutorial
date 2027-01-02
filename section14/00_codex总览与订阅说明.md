@@ -112,7 +112,7 @@ Codex **没有独立的订阅套餐**，其用量包含在所有 ChatGPT 套餐�
 | 01   | Codex 在 VS Code 中的安装与配置 | VS Code 扩展、CLI、auth.json、config.toml               |
 | 02   | Codex 网络代理与第三方网关接入 | Codex 代理配置、自定义 Provider、网关接入               |
 
-> Claude Code 已独立为 [section13](../section13/)。接口模式选择与排错（三类协议对比、错误矩阵、排查顺序）见 [section10/01](../section10/01_接口模式选择与排错.md)。
+> Claude Code 见 [section13](../section13/)，Gemini 与 Google Antigravity 见 [section15](../section15/)。接口模式选择与排错（三类协议对比、错误矩阵、排查顺序）见 [section10/01](../section10/01_接口模式选择与排错.md)。
 
 ## 练习任务
 
