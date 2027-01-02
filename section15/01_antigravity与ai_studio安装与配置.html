@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh" dir="ltr"><head><title>01_antigravity与ai_studio安装与配置 | Obsidian 教程</title><meta charset="utf-8"/><link rel="preload" href="../index-3ab73808.css" as="style"/><link rel="preload" href="../prescript-2bfc6315.js" as="script"/><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin="anonymous"/><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.min.css"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Obsidian 教程"/><meta property="og:title" content="01_antigravity与ai_studio安装与配置 | Obsidian 教程"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="01_antigravity与ai_studio安装与配置 | Obsidian 教程"/><meta name="twitter:description" content="Google Antigravity 与 AI Studio 安装与配置 学习目标 分清 Google Antigravity 的六种产品形态（含网页版），并根据自己的习惯选出主力入口。 掌握 Antigravity App、VS Code 官方扩展与终端 CLI（agy）的安装与登录流程。 掌握个人账号的 BYOK（自带 Gemini API Key） 配置，做到订阅额度与按量 API 灵活切换。 熟悉 Antigravity 的模型选择、思考强度、安全权限、斜杠命令以及 .agents/ 自定义目录（Skills / Rules / MCP / Plugins）。 掌握 Google AI..."/><meta property="og:description" content="Google Antigravity 与 AI Studio 安装与配置 学习目标 分清 Google Antigravity 的六种产品形态（含网页版），并根据自己的习惯选出主力入口。 掌握 Antigravity App、VS Code 官方扩展与终端 CLI（agy）的安装与登录流程。 掌握个人账号的 BYOK（自带 Gemini API Key） 配置，做到订阅额度与按量 API 灵活切换。 熟悉 Antigravity 的模型选择、思考强度、安全权限、斜杠命令以及 .agents/ 自定义目录（Skills / Rules / MCP / Plugins）。 掌握 Google AI..."/><meta property="og:image:alt" content="Google Antigravity 与 AI Studio 安装与配置 学习目标 分清 Google Antigravity 的六种产品形态（含网页版），并根据自己的习惯选出主力入口。 掌握 Antigravity App、VS Code 官方扩展与终端 CLI（agy）的安装与登录流程。 掌握个人账号的 BYOK（自带 Gemini API Key） 配置，做到订阅额度与按量 API 灵活切换。 熟悉 Antigravity 的模型选择、思考强度、安全权限、斜杠命令以及 .agents/ 自定义目录（Skills / Rules / MCP / Plugins）。 掌握 Google AI..."/><meta property="twitter:domain" content="FDscend.github.io/obsidian_tutorial"/><meta property="og:url" content="https://fdscend.github.io/obsidian_tutorial/section15/01_antigravity与ai_studio安装与配置"/><meta property="twitter:url" content="https://fdscend.github.io/obsidian_tutorial/section15/01_antigravity与ai_studio安装与配置"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="Google Antigravity 与 AI Studio 安装与配置 学习目标 分清 Google Antigravity 的六种产品形态（含网页版），并根据自己的习惯选出主力入口。 掌握 Antigravity App、VS Code 官方扩展与终端 CLI（agy）的安装与登录流程。 掌握个人账号的 BYOK（自带 Gemini API Key） 配置，做到订阅额度与按量 API 灵活切换。 熟悉 Antigravity 的模型选择、思考强度、安全权限、斜杠命令以及 .agents/ 自定义目录（Skills / Rules / MCP / Plugins）。 掌握 Google AI..."/><meta name="generator" content="Quartz"/><link href="../index-3ab73808.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-735924e0.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-589c1cea.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-bbc3f7c0.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-2911f5d1.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-e427079e.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-53b25b2b.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-c93c6a44.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-8a06014f.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-77d6a441.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-6ee21cee.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-1ea6ad18.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-34bdfded.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-788c9ca3.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-642859cd.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-4abc06bd.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-274a3dfe.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-94cb6c84.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-58d5ff56.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-caf7c009.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-a5c806d2.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-6bd36952.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-25d73104.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-4e7d2b3f.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-a4157026.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-a098cb6f.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../prescript-2bfc6315.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image" content="https://FDscend.github.io/obsidian_tutorial/section15/01_antigravity与ai_studio安装与配置-og-image.webp"/><meta property="og:image:url" content="https://FDscend.github.io/obsidian_tutorial/section15/01_antigravity与ai_studio安装与配置-og-image.webp"/><meta name="twitter:image" content="https://FDscend.github.io/obsidian_tutorial/section15/01_antigravity与ai_studio安装与配置-og-image.webp"/><meta property="og:image:type" content="image/webp"/></head><body data-slug="section15/01_antigravity与ai_studio安装与配置" data-basepath="/obsidian_tutorial"><div id="quartz-root" class="page" data-frame="default"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Obsidian 教程</a></h2><div class="mobile-only"><div class="spacer"></div></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 0.5rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button" aria-label="搜索" aria-expanded="false"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>搜索</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="搜索内容..." placeholder="搜索内容..."/><div class="search-layout" data-preview="true" data-field-priority="[&quot;title&quot;,&quot;content&quot;,&quot;tags&quot;]"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode" aria-label="暗色模式"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="暗色模式"><title>暗色模式</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="亮色模式"><title>亮色模式</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode" aria-label="阅读模式"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="阅读模式"><title>阅读模式</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer nav-files-container" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a2, b2) => {\n    if (!a2.isFolder &amp;&amp; !b2.isFolder || a2.isFolder &amp;&amp; b2.isFolder) {\n      return (a2.displayName || \&quot;\&quot;).localeCompare(b2.displayName || \&quot;\&quot;, void 0, {\n        numeric: true,\n        sensitivity: \&quot;base\&quot;\n      });\n    }\n    if (!a2.isFolder &amp;&amp; b2.isFolder) {\n      return 1;\n    }\n    return -1;\n  }&quot;,&quot;filterFn&quot;:&quot;(node) => node.slugSegment !== \&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;(node) => {\n    return node;\n  }&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-34" aria-label="探索"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>探索</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-34" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#" class="nav-file-title tree-item-self"></a></li></template><template id="template-folder"><li><div class="folder-container nav-folder-title tree-item-self"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon nav-folder-collapse-indicator collapse-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content tree-item-children"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../section15/">section15</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>01_antigravity与ai_studio安装与配置</a></div></nav><h1 class="article-title">01_antigravity与ai_studio安装与配置</h1><details class="note-properties metadata-container" open data-collapsed="false"><summary class="note-properties-header"><span class="note-properties-title">Properties</span><span class="note-properties-count">1</span></summary><table class="note-properties-table"><tbody><tr class="note-properties-row metadata-property"><td class="note-properties-key metadata-property-key">tags</td><td class="note-properties-value metadata-property-value"><span class="note-properties-tags"><a href="../tags/tutorial" class="internal internal-link tag-link">tutorial</a><span class="note-properties-separator">, </span><a href="../tags/gemini" class="internal internal-link tag-link">gemini</a><span class="note-properties-separator">, </span><a href="../tags/antigravity" class="internal internal-link tag-link">antigravity</a><span class="note-properties-separator">, </span><a href="../tags/ai-studio" class="internal internal-link tag-link">ai-studio</a><span class="note-properties-separator">, </span><a href="../tags/installation" class="internal internal-link tag-link">installation</a><span class="note-properties-separator">, </span><a href="../tags/configuration" class="internal internal-link tag-link">configuration</a></span></td></tr></tbody></table></details><p show-comma="true" class="content-meta"><time datetime="2027-01-02T04:55:41.427Z">2027年1月02日</time><span>19分钟阅读</span></p></div></div><article class="popover-hint"><div class="markdown-preview-view markdown-rendered"><h1 id="google-antigravity-与-ai-studio-安装与配置">Google Antigravity 与 AI Studio 安装与配置<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#google-antigravity-与-ai-studio-安装与配置" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<h2 id="学习目标">学习目标<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#学习目标" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>分清 Google Antigravity 的六种产品形态（含网页版），并根据自己的习惯选出主力入口。</li>
+<li>掌握 Antigravity App、VS Code 官方扩展与终端 CLI（<code>agy</code>）的安装与登录流程。</li>
+<li>掌握个人账号的 <strong>BYOK（自带 Gemini API Key）</strong> 配置，做到订阅额度与按量 API 灵活切换。</li>
+<li>熟悉 Antigravity 的模型选择、思考强度、安全权限、斜杠命令以及 <code>.agents/</code> 自定义目录（Skills / Rules / MCP / Plugins）。</li>
+<li>掌握 Google AI Studio 的基础使用流程：Playground 调试、申请 <code>GEMINI_API_KEY</code> 与查看速率限额。</li>
+</ul>
+<h2 id="前置条件">前置条件<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#前置条件" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>已阅读 <a href="../section15/00_gemini与antigravity总览与订阅说明" class="internal internal-link alias" data-slug="section15/00_gemini与antigravity总览与订阅说明">00_gemini与antigravity总览与订阅说明</a>，了解各套餐与模型定位。</li>
+<li>已准备好一个可正常访问 Google 服务的 Google 账号（账号注册与地区要求参考 <a href=".././section9/01_账号注册与2fa配置" class="internal internal-link alias" data-slug="section9/01_账号注册与2fa配置">section9/01</a>）。</li>
+<li>如打算使用 VS Code 扩展或 CLI，已安装 VS Code（版本 ≥ 1.90）或终端环境（参考 <a href=".././section1/02_vscode安装与配置" class="internal internal-link alias" data-slug="section1/02_vscode安装与配置">section1/02</a> 与 <a href=".././section10/" class="internal internal-link alias" data-slug="section10/index">section10</a>）。</li>
+</ul>
+<h2 id="先选对入口antigravity-的六种形态">先选对入口：Antigravity 的六种形态<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#先选对入口antigravity-的六种形态" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>与只在单一终端或编辑器里运行的工具不同，Google Antigravity 提供了覆盖<strong>云端网页 + 本地桌面 + 编辑器 + 终端 + SDK</strong> 的六种形态。<strong>新手不需要全装</strong>，按场景选 1–2 个即可：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th style="text-align:left;">产品形态</th><th style="text-align:left;">特点与定位</th><th style="text-align:left;">适用账号</th><th style="text-align:left;">推荐人群</th></tr></thead><tbody><tr><td style="text-align:left;"><strong>Antigravity 网页版（<code>antigravity.google.com</code>）</strong></td><td style="text-align:left;">浏览器直开免安装，提供两种模式：① <strong>Remote Agents</strong>（在 Google 云端隔离沙箱后台运行，关掉电脑也能继续跑，支持 GitHub / Google Drive / 上传文件）；② <strong>Remote Control</strong>（扫码/配对远程操控本机开着的 App 或 CLI）</td><td style="text-align:left;">个人（<code>v2.43.0</code> 起全部个人套餐均可用 Remote Agents）/ 企业与 Workspace（需管理员开启）</td><td style="text-align:left;"><strong>零安装快速体验 / 外出远程看进度 / 后台跑长任务</strong>的用户</td></tr><tr><td style="text-align:left;"><strong>Antigravity App（桌面端）</strong></td><td style="text-align:left;">独立并行桌面应用：左侧多项目/会话/定时任务/插件管理 + 中央对话画布 + 右侧辅助面板（子代理、Artifacts、变更文件、终端）；支持与网页版 Remote Agents 双向同步插件</td><td style="text-align:left;">个人 / Workspace / GCP / Enterprise</td><td style="text-align:left;"><strong>本地主力推荐</strong>：想把 Agent 当”并行工作台”、同时盯多个任务与文档的学员</td></tr><tr><td style="text-align:left;"><strong>官方 IDE 扩展</strong></td><td style="text-align:left;">嵌入现有编辑器（VS Code / JetBrains / Android Studio / Zed / Xcode / Eclipse 等）的侧边栏 Agent、内联 diff 与规划模式</td><td style="text-align:left;">个人 / Workspace / GCP / Enterprise</td><td style="text-align:left;"><strong>习惯留在 VS Code 的学员</strong>：与本教程原有 VS Code 工作流无缝融合</td></tr><tr><td style="text-align:left;"><strong>Antigravity IDE</strong></td><td style="text-align:left;">基于 VS Code 构建的独立 AI-first 编辑器，内置 Antigravity Tab（Supercomplete / Tab to Jump / Tab to Import）与内联指令（<code>Ctrl+I</code>）</td><td style="text-align:left;"><strong>仅限个人 Google 账号</strong></td><td style="text-align:left;">想要全套 Tab 预测补全 + 编辑器内深度集成的个人开发者</td></tr><tr><td style="text-align:left;"><strong>Antigravity CLI（<code>agy</code>）</strong></td><td style="text-align:left;">轻量终端 TUI，支持斜杠命令、子代理、Remote Control 守护进程与管道脚本</td><td style="text-align:left;">个人 / Workspace / GCP / Enterprise</td><td style="text-align:left;">习惯纯终端、SSH 远程开发或脚本化调用的用户</td></tr><tr><td style="text-align:left;"><strong>Python SDK</strong></td><td style="text-align:left;"><code>pip install google-antigravity</code>，在 Python 代码中异步创建与编排 Agent</td><td style="text-align:left;">API Key / 开发者集成</td><td style="text-align:left;">需要在自动化流水线或测试框架里编程调用 Agent 的进阶用户</td></tr></tbody></table></div>
+<div class="callout tip" data-callout="tip">
+<div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner">怎么搭配最顺手？</div></div>
+<div class="callout-content">
+<ul>
+<li><strong>零配置尝鲜</strong>：直接浏览器打开 <a href="https://antigravity.google.com" class="external external-link">antigravity.google.com<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> 用网页版 Remote Agents 跑一个 GitHub 仓库或文档任务，连客户端都不用装。</li>
+<li><strong>本地日常主力</strong>：<strong>Antigravity App（跑大型多步骤任务 + 查看产物与浏览器预览）+ VS Code / Obsidian（精修文本与预览渲染）</strong>，出门时用网页版 <strong>Remote Control</strong> 随时续接本机会话；或者直接在 <strong>VS Code 里装官方 Antigravity 扩展</strong>，单窗口搞定全部流程。</li>
+</ul>
+</div>
+</div>
+<hr/>
+<h2 id="第-1-步安装-google-antigravity">第 1 步：安装 Google Antigravity<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#第-1-步安装-google-antigravity" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="方式-a直接使用网页版免安装">方式 A：直接使用网页版（免安装）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#方式-a直接使用网页版免安装" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ol>
+<li>在浏览器访问 <a href="https://antigravity.google.com" class="external external-link">antigravity.google.com<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> 并登录你的 Google 账号。</li>
+<li>选择 <strong>Remote Agents</strong>（云端沙箱）：关联 GitHub 仓库、Google Drive 或直接上传文件，即可在云端运行 Agent；自 **Antigravity App <code>v2.43.0</code>（2026-12-22）**起，Remote Agents 已面向全部个人套餐（含 Free / Plus / Pro 试用 / Pro / Ultra）开放，并与桌面 App 支持插件双向同步。</li>
+<li>如需操控自己电脑上的本地仓库，先在本地安装桌面 App 或 CLI，再通过网页版的 <strong>Remote Control</strong> 配对接入即可。</li>
+</ol>
+<h3 id="方式-b安装-antigravity-桌面-app本地主力推荐">方式 B：安装 Antigravity 桌面 App（本地主力推荐）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#方式-b安装-antigravity-桌面-app本地主力推荐" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ol>
+<li>访问官网 <a href="https://antigravity.google" class="external external-link">antigravity.google<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> 下载对应系统（Windows / macOS / Linux）的 <strong>Antigravity App</strong> 安装包。</li>
+<li>按向导完成安装并启动。</li>
+<li>启动后左侧栏可添加你的工作区文件夹（例如克隆到本地的 <code>obsidian_tutorial</code> 仓库）。</li>
+</ol>
+<blockquote>
+<p>💡 Windows 与 macOS 上 <strong><code>v2.39.0</code>（2026-12-08）及之后版本</strong>的 Antigravity App 会<strong>自动识别操作系统代理（System Proxy）</strong>，一般无需手动配置代理环境变量（详见 <a href="../section15/02_antigravity网络代理与多接口接入" class="internal internal-link alias" data-slug="section15/02_antigravity网络代理与多接口接入">02_antigravity网络代理与多接口接入</a>）。</p>
+</blockquote>
+<h3 id="方式-c在-vs-code-中安装官方扩展">方式 C：在 VS Code 中安装官方扩展<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#方式-c在-vs-code-中安装官方扩展" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ol>
+<li>打开 VS Code（确认版本 ≥ 1.90），按 <code>Ctrl+Shift+X</code>（macOS 为 <code>Cmd+Shift+X</code>）打开扩展面板。</li>
+<li>搜索 <strong>Google Antigravity</strong>（确认发行方为 <strong>Google</strong>）。</li>
+<li>点击 <strong>安装</strong>。</li>
+<li>安装完成后，左侧活动栏会出现 Antigravity 图标；首次启动时扩展会自动拉起本地辅助后端服务。</li>
+</ol>
+<h3 id="方式-d使用终端-cliagy">方式 D：使用终端 CLI（<code>agy</code>）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#方式-d使用终端-cliagy" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>按 <a href="https://antigravity.google" class="external external-link">antigravity.google<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> 的 CLI 安装指引完成安装后，在终端直接运行：</p>
+<figure data-rehype-pretty-code-figure><pre tabindex="0" data-language="bash" data-theme="github-light github-dark"><code data-language="bash" data-theme="github-light github-dark" style="display:grid;"><span data-line><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;" data-token-type="function">agy</span></span></code></pre></figure>
+<p>常用终端操作：</p>
+<ul>
+<li>查看帮助与参数：<code>agy --help</code></li>
+<li>在交互界面内查看全部斜杠命令：<code>/help</code></li>
+<li>退出交互会话：<code>/exit</code>、<code>/quit</code> 或连按两次 <code>Ctrl+D</code></li>
+</ul>
+<hr/>
+<h2 id="第-2-步登录与选择鉴权方式">第 2 步：登录与选择鉴权方式<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#第-2-步登录与选择鉴权方式" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Antigravity 支持三种主要鉴权路径，按你的账号类型选择：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th style="text-align:left;">鉴权方式</th><th style="text-align:left;">适用场景</th><th style="text-align:left;">操作入口</th></tr></thead><tbody><tr><td style="text-align:left;"><strong>Continue with Google（统一登录）</strong></td><td style="text-align:left;">个人 Google 账号（Free / Plus / Pro / Ultra）或 Google Workspace 账号</td><td style="text-align:left;">首次启动点击 <strong>Continue with Google</strong>，在浏览器完成授权；若账号下有多个方案，在 <strong>Select plan</strong> 页面选择</td></tr><tr><td style="text-align:left;"><strong>Enterprise SSO / GCP 项目</strong></td><td style="text-align:left;">企业 Workforce Identity Federation 或自有 GCP 项目（Vertex AI 按量 / Gemini Enterprise）</td><td style="text-align:left;">登录页选择 <strong>Use enterprise SSO</strong>，或在 <strong>Other plan options</strong> 中选择 <strong>Gemini Enterprise</strong> / <strong>Gemini platform API</strong>，填入 GCP 项目 ID 并选择多区域（Global / US / Europe）</td></tr><tr><td style="text-align:left;"><strong>BYOK（个人 Gemini API Key）</strong></td><td style="text-align:left;">仅限<strong>个人 Google 账号</strong>：希望本地对话走 AI Studio API 按量计费，不消耗套餐配额（桌面 App 自 <code>v2.39.0</code> 起支持）</td><td style="text-align:left;">在 App 的 <strong>Settings → Models → API Keys</strong> 填入 Key（存入系统凭据库，重启应用生效），或在 CLI 中配置 <code>modelProvider: &quot;gemini&quot;</code> 与 <code>GEMINI_API_KEY</code></td></tr></tbody></table></div>
+<div class="callout warning" data-callout="warning">
+<div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner">Workspace 账号不支持 BYOK</div></div>
+<div class="callout-content">
+<p>个人 Gemini API Key（BYOK）仅对个人 Google 账号开放；Google Workspace、Team 与 Gemini Enterprise 账号由组织统一管理模型与计费。</p>
+</div>
+</div>
+<h3 id="antigravity-cli-配置文件位置">Antigravity CLI 配置文件位置<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#antigravity-cli-配置文件位置" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>与 Claude 的 <code>~/.claude/settings.json</code>、Codex 的 <code>~/.codex/config.toml</code> 类似，<code>agy</code> CLI 的全局配置保存在：</p>
+<ul>
+<li><strong>macOS / Linux</strong>：<code>~/.gemini/antigravity-cli/settings.json</code></li>
+<li><strong>Windows</strong>：<code>%USERPROFILE%\.gemini\antigravity-cli\settings.json</code></li>
+</ul>
+<p>个人账号如需通过 CLI 使用 BYOK，可结合环境变量 <code>GEMINI_API_KEY</code> 与该配置中的 <code>modelProvider</code> 切换（字段详情以 <a href="https://antigravity.google/docs/cli/reference.md" class="external external-link">CLI Reference<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> 为准）。</p>
+<hr/>
+<h2 id="第-3-步模型选择思考强度与安全权限">第 3 步：模型选择、思考强度与安全权限<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#第-3-步模型选择思考强度与安全权限" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>登录完成后，先花 2 分钟把<strong>模型</strong>和<strong>权限</strong>调顺手，能避免后续频繁被打断或误消耗额度：</p>
+<h3 id="1-模型与思考强度搭配建议">1. 模型与思考强度搭配建议<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-模型与思考强度搭配建议" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th style="text-align:left;">任务类型</th><th style="text-align:left;">推荐模型</th><th style="text-align:left;">思考强度</th><th style="text-align:left;">原因</th></tr></thead><tbody><tr><td style="text-align:left;">简单格式修正、批量改名、单文件小改动</td><td style="text-align:left;"><strong>Gemini 4 Hydrogen</strong></td><td style="text-align:left;"><code>Low</code> / <code>Medium</code></td><td style="text-align:left;">响应快、几乎不占旗舰额度</td></tr><tr><td style="text-align:left;">日常代码编写、写教程章节、定位 Bug</td><td style="text-align:left;"><strong>Gemini 4 Neon</strong> 或 <strong>Orchestrator</strong></td><td style="text-align:left;"><code>Medium</code> / <code>High</code></td><td style="text-align:left;">推理质量高且单位任务成本更优</td></tr><tr><td style="text-align:left;">跨模块架构设计、棘手疑难排查</td><td style="text-align:left;"><strong>Gemini 4 Neon / Carbon</strong></td><td style="text-align:left;"><code>High</code> / <code>Extra</code></td><td style="text-align:left;">充分展开多步推演，减少返工</td></tr></tbody></table></div>
+<h3 id="2-安全权限与沙箱策略app-设置">2. 安全权限与沙箱策略（App 设置）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-安全权限与沙箱策略app-设置" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>在 Antigravity App 的 <strong>Settings</strong> 中，权限分为<strong>全局设置（Global）<strong>与</strong>项目级覆盖（Project-Level，优先级更高）</strong>：</p>
+<ul>
+<li><strong>Tool Execution Policy（终端命令审批策略）</strong>：
+<ul>
+<li><code>proceed-in-sandbox</code>：默认安全推荐，命令在受限沙箱中自动执行（无外网、限工作区读写），只有越界操作才弹窗请求批准；</li>
+<li><code>request-review</code>：每条命令都先经你确认再执行，适合新手或敏感仓库；</li>
+<li><code>strict</code> / <code>always-proceed</code>：分别对应最严格审查与全自动放行。</li>
+</ul>
+</li>
+<li><strong>Non-Workspace File Access / Internet Access Policy</strong>：可按需设为 <code>allow</code> / <code>ask</code> / <code>deny</code>，并配置命令白名单/黑名单与浏览器域名白名单。</li>
+</ul>
+<hr/>
+<h2 id="第-4-步antigravity-特色工作流与-agents-自定义体系">第 4 步：Antigravity 特色工作流与 <code>.agents/</code> 自定义体系<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#第-4-步antigravity-特色工作流与-agents-自定义体系" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>如果你已经学过 <a href=".././section11/" class="internal internal-link alias" data-slug="section11/index">section11</a> 和 <a href=".././section12/" class="internal internal-link alias" data-slug="section12/index">section12</a> 的 Copilot 自定义机制，上手 Antigravity 会非常轻松——它们的核心思想高度一致，而且 Antigravity 把多模态与自动化能力整合得更深：</p>
+<h3 id="1-对话画布高频用法">1. 对话画布高频用法<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-对话画布高频用法" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th style="text-align:left;">操作</th><th style="text-align:left;">触发方式</th><th style="text-align:left;">用途</th></tr></thead><tbody><tr><td style="text-align:left;"><strong>斜杠命令</strong></td><td style="text-align:left;">输入 <code>/</code></td><td style="text-align:left;">触发内置工作流，例如 <code>/plan</code>（先规划再动手）、<code>/compact</code>（压缩上下文）、<code>/schedule</code>（定时或周期任务）、<code>/browser</code>（浏览器交互）、<code>/goal</code>（长任务深度推进）、<code>/usage</code>（查额度）</td></tr><tr><td style="text-align:left;"><strong><code>@</code> 上下文引用</strong></td><td style="text-align:left;">输入 <code>@</code></td><td style="text-align:left;">直接挂载指定文件、文件夹、历史对话、终端会话、规则或 MCP 工具</td></tr><tr><td style="text-align:left;"><strong>媒体拖拽</strong></td><td style="text-align:left;">拖入或粘贴图片/文件</td><td style="text-align:left;">直接把界面截图、报错图、PDF 或设计稿发给 Agent 分析</td></tr><tr><td style="text-align:left;"><strong>辅助面板</strong></td><td style="text-align:left;">右侧 Auxiliary Pane</td><td style="text-align:left;">实时查看 <strong>Artifacts（计划/报告文档）</strong>、<strong>Files Changed（代码变更 diff）</strong>、<strong>Subagents（并行子代理）</strong> 与 <strong>Terminals（后台任务）</strong></td></tr></tbody></table></div>
+<h3 id="2-工作区自定义目录-agents">2. 工作区自定义目录 <code>.agents/</code><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-工作区自定义目录-agents" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>Antigravity 会自动发现并加载工作区根目录下的 <code>.agents/</code> 配置（这也是本教程仓库里已经存在的目录）：</p>
+<figure data-rehype-pretty-code-figure><pre tabindex="0" data-language="text" data-theme="github-light github-dark"><code data-language="text" data-theme="github-light github-dark" style="display:grid;"><span data-line><span>&lt;项目根目录>/</span></span>
+<span data-line><span>└── .agents/</span></span>
+<span data-line><span>    └── skills/</span></span>
+<span data-line><span>        ├── obsidian-callout/</span></span>
+<span data-line><span>        │   └── SKILL.md       # 教 Agent 规范使用 Obsidian Callout 语法</span></span>
+<span data-line><span>        └── defuddle/</span></span>
+<span data-line><span>            └── SKILL.md       # 教 Agent 用 Defuddle 提取干净网页 Markdown</span></span></code></pre></figure>
+<p>除此之外，在 Antigravity App 左侧的 <strong>Plugins</strong> 面板中，还可以一键浏览和安装官方/合作插件（如 GitHub、Obsidian、Notion、Figma、Chrome DevTools 等），或统一管理 <strong>Skills &amp; Rules</strong>、<strong>Custom Agents</strong> 与 <strong>MCP Servers</strong>。</p>
+<div class="callout note" data-callout="note">
+<div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner">规则文件也能共用</div></div>
+<div class="callout-content">
+<p>像本仓库根目录的 <code>AGENTS.md</code>（定义 Markdown 高亮语法、美元符号转义、Git 提交规范等），Antigravity 同样会自动识别并严格遵守——换言之，<span class="text-highlight">一套写好的工作区规则和 Skills，可以在 Copilot、Claude Code、Codex 与 Antigravity 之间大面积复用</span>。</p>
+</div>
+</div>
+<hr/>
+<h2 id="第-5-步google-ai-studio-快速上手">第 5 步：Google AI Studio 快速上手<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#第-5-步google-ai-studio-快速上手" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>即使你平时主要用 Antigravity 写代码，也强烈建议同时熟悉 <strong>Google AI Studio</strong>（<a href="https://aistudio.google.com" class="external external-link">aistudio.google.com<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>）——它既是免费的”超长上下文实验室”，也是申请 <code>GEMINI_API_KEY</code> 的官方控制台。</p>
+<h3 id="1-在-playground-做原型与超长文档分析">1. 在 Playground 做原型与超长文档分析<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-在-playground-做原型与超长文档分析" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ol>
+<li>打开 <a href="https://aistudio.google.com" class="external external-link">aistudio.google.com<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>，用 Google 账号登录。</li>
+<li>在左侧选择 <strong>Chat / Playground</strong>，右侧面板可以精细调节：
+<ul>
+<li><strong>Model</strong>：选择最新 Gemini 模型（含 Flash / Pro 系列）。</li>
+<li><strong>System Instructions</strong>：填写系统提示词（适合验证 Prompt 模板）。</li>
+<li><strong>Temperature / Thinking Budget</strong>：控制发散度与思考预算。</li>
+<li><strong>Tools</strong>：按需开启 Google Search 联网搜索、Code Execution 或结构化 JSON 输出。</li>
+</ul>
+</li>
+<li>直接拖入整本 PDF、长视频或成批笔记文件，利用 Gemini 的超长上下文窗口做一次性归纳。</li>
+</ol>
+<h3 id="2-创建并管理-gemini_api_key">2. 创建并管理 <code>GEMINI_API_KEY</code><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-创建并管理-gemini_api_key" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ol>
+<li>点击左侧栏 <strong>Get API key</strong>（或 <strong>API Keys</strong>）。</li>
+<li>点击 <strong>Create API key</strong>，将其绑定到一个 Google Cloud 项目（首次使用可自动新建）。</li>
+<li>复制生成的密钥（通常以 <code>AIza...</code> 开头），妥善保存到密码管理器或本地 <code>.env</code>（<strong>绝不提交到 Git 仓库</strong>）。</li>
+<li>如需取消隐私限制、解除低速率瓶颈或使用旗舰付费模型，在 Key 管理页点击 <strong>Set up billing</strong> 绑定结算账号，即可升级到 <strong>Paid Tier</strong>。</li>
+<li>访问 <a href="https://aistudio.google.com/rate-limit" class="external external-link">aistudio.google.com/rate-limit<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> 随时查看当前项目的 RPM / TPM / RPD 上限与实时消耗。</li>
+</ol>
+<div class="callout danger" data-callout="danger">
+<div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner">牢记免费档的隐私边界</div></div>
+<div class="callout-content">
+<p>在未绑定付费账单的 <strong>Free Tier</strong> 下，你在 AI Studio 网页或通过免费 API Key 发送的内容<strong>可能被 Google 用于改进产品</strong>。涉及公司私有源码、未公开论文、个人隐私或密钥的内容，请务必：</p>
+<ul>
+<li>改用 <strong>Paid Tier</strong>（绑定结算后内容不用于模型训练），或</li>
+<li>使用 <strong>Google Workspace / GCP Vertex AI</strong> 企业条款环境。</li>
+</ul>
+</div>
+</div>
+<hr/>
+<h2 id="第-6-步验证安装">第 6 步：验证安装<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#第-6-步验证安装" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ol>
+<li>在 Antigravity App（或 VS Code 的 Google Antigravity 扩展）中打开本教程仓库。</li>
+<li>输入一句测试指令：
+<figure data-rehype-pretty-code-figure><pre tabindex="0" data-language="text" data-theme="github-light github-dark"><code data-language="text" data-theme="github-light github-dark" style="display:grid;"><span data-line><span>请阅读 README.md 和 AGENTS.md，用三句话总结这个仓库的定位与写作规范。</span></span></code></pre></figure>
+</li>
+<li>观察 Agent 是否能自动调用文件读取工具并准确汇总仓库规范（包括 <code>==高亮==</code> 和 <code>\$</code> 转义规则）。</li>
+<li>打开 <strong>Settings → Models &amp; Usage</strong>（或 CLI 输入 <code>/usage</code>），确认账号方案与额度状态正常显示。</li>
+</ol>
+<h2 id="常见问题">常见问题<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#常见问题" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>Q：我有 Google Workspace 公司邮箱，为什么在独立 Antigravity IDE 里无法登录？</strong><br/>
+A：独立的 Antigravity IDE 目前仅支持个人 Google 账号。Workspace、Team 与 Gemini Enterprise 用户请改用 <strong>Antigravity App</strong>、<strong><code>agy</code> CLI</strong> 或 <strong>VS Code 官方扩展</strong>；若提示未开通权限，需联系域名管理员在 <code>gemini.admin.google.com</code> 开启 Antigravity 服务。</p>
+<p><strong>Q：已经在 Antigravity App 里配好了 BYOK（API Key），为什么额度还是在扣套餐？</strong><br/>
+A：先确认 <strong>Settings → Models → API Keys</strong> 中的个人 Key 已启用且当前会话选择了由该 Key 路由的模型（注意 BYOK 仅支持个人账号的本地会话）；若已启用，调用会直接计入 Google AI Studio API 账单而不再消耗订阅配额。</p>
+<p><strong>Q：免费版 Google AI Pro 试用账号为什么选不了 Gemini 4 Neon？</strong><br/>
+A：标准免费/促销试用期的 Pro 账号在 Antigravity 中属于 Starter 级模型权限（默认提供 Hydrogen）；升级为正式付费 Google AI Pro / Ultra 后即可解锁 Neon、Carbon、Orchestrator 与第三方合作模型。</p>
+<p><strong>Q：<code>.agents/skills/</code> 和 <code>.github/skills/</code> 有什么区别？</strong><br/>
+A：<code>.github/skills/</code> 主要是 GitHub Copilot 的约定路径，而 <code>.agents/skills/</code> 是 Antigravity 原生自动扫描的工作区自定义目录；两者的 <code>SKILL.md</code> 编写思路高度相通，在团队多工具协作时可以按需同步或做说明文档映射。</p>
+<h2 id="练习任务">练习任务<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#练习任务" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ol>
+<li>选择一种你最顺手的入口（Antigravity App 或 VS Code 官方扩展），完成安装、登录并打开本教程仓库。</li>
+<li>在对话中使用 <code>@</code> 引用 <code>README.md</code>，尝试用 <code>/plan</code> 规划一个小修改（先不落地执行），体验规划模式与辅助面板。</li>
+<li>登录 <a href="https://aistudio.google.com" class="external external-link">aistudio.google.com<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>，创建一个测试用 <code>GEMINI_API_KEY</code>（用完可删除或妥善保管），并查看 Rate Limit Dashboard 中免费档的限额数值。</li>
+<li>检查本仓库 <code>.agents/skills/</code> 目录下的现有技能文件，了解它们是如何约束 Agent 行为的。</li>
+</ol>
+<h2 id="验收清单">验收清单<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#验收清单" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul class="contains-task-list">
+<li class="task-list-item" data-task=" "><input type="checkbox" class="checkbox-toggle"/> 能说出 Antigravity 六种形态（含网页版 Remote Agents / Remote Control）的区别，并完成至少一种入口的登录体验。</li>
+<li class="task-list-item" data-task=" "><input type="checkbox" class="checkbox-toggle"/> 能根据任务复杂度合理选择 Hydrogen / Neon / Carbon / Orchestrator 与思考强度。</li>
+<li class="task-list-item" data-task=" "><input type="checkbox" class="checkbox-toggle"/> 理解全局权限与项目级权限的覆盖关系，知道沙箱执行的安全意义。</li>
+<li class="task-list-item" data-task=" "><input type="checkbox" class="checkbox-toggle"/> 能在 Google AI Studio 中使用 Playground 并正确管理 <code>GEMINI_API_KEY</code>。</li>
+<li class="task-list-item" data-task=" "><input type="checkbox" class="checkbox-toggle"/> 清楚 Free Tier 与 Paid Tier 的数据隐私差异。</li>
+</ul></div></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>关系图谱</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc"><button type="button" class="toc-header" aria-controls="toc-34" aria-expanded="true"><h3>目录</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-0" class="toc-content overflow"><li class="depth-0"><a href="#google-antigravity-与-ai-studio-安装与配置" data-for="google-antigravity-与-ai-studio-安装与配置">Google Antigravity 与 AI Studio 安装与配置</a></li><li class="depth-1"><a href="#学习目标" data-for="学习目标">学习目标</a></li><li class="depth-1"><a href="#前置条件" data-for="前置条件">前置条件</a></li><li class="depth-1"><a href="#先选对入口antigravity-的六种形态" data-for="先选对入口antigravity-的六种形态">先选对入口：Antigravity 的六种形态</a></li><li class="depth-1"><a href="#第-1-步安装-google-antigravity" data-for="第-1-步安装-google-antigravity">第 1 步：安装 Google Antigravity</a></li><li class="depth-2"><a href="#方式-a直接使用网页版免安装" data-for="方式-a直接使用网页版免安装">方式 A：直接使用网页版（免安装）</a></li><li class="depth-2"><a href="#方式-b安装-antigravity-桌面-app本地主力推荐" data-for="方式-b安装-antigravity-桌面-app本地主力推荐">方式 B：安装 Antigravity 桌面 App（本地主力推荐）</a></li><li class="depth-2"><a href="#方式-c在-vs-code-中安装官方扩展" data-for="方式-c在-vs-code-中安装官方扩展">方式 C：在 VS Code 中安装官方扩展</a></li><li class="depth-2"><a href="#方式-d使用终端-cliagy" data-for="方式-d使用终端-cliagy">方式 D：使用终端 CLI（agy）</a></li><li class="depth-1"><a href="#第-2-步登录与选择鉴权方式" data-for="第-2-步登录与选择鉴权方式">第 2 步：登录与选择鉴权方式</a></li><li class="depth-2"><a href="#antigravity-cli-配置文件位置" data-for="antigravity-cli-配置文件位置">Antigravity CLI 配置文件位置</a></li><li class="depth-1"><a href="#第-3-步模型选择思考强度与安全权限" data-for="第-3-步模型选择思考强度与安全权限">第 3 步：模型选择、思考强度与安全权限</a></li><li class="depth-2"><a href="#1-模型与思考强度搭配建议" data-for="1-模型与思考强度搭配建议">1. 模型与思考强度搭配建议</a></li><li class="depth-2"><a href="#2-安全权限与沙箱策略app-设置" data-for="2-安全权限与沙箱策略app-设置">2. 安全权限与沙箱策略（App 设置）</a></li><li class="depth-1"><a href="#第-4-步antigravity-特色工作流与-agents-自定义体系" data-for="第-4-步antigravity-特色工作流与-agents-自定义体系">第 4 步：Antigravity 特色工作流与 .agents/ 自定义体系</a></li><li class="depth-2"><a href="#1-对话画布高频用法" data-for="1-对话画布高频用法">1. 对话画布高频用法</a></li><li class="depth-2"><a href="#2-工作区自定义目录-agents" data-for="2-工作区自定义目录-agents">2. 工作区自定义目录 .agents/</a></li><li class="depth-1"><a href="#第-5-步google-ai-studio-快速上手" data-for="第-5-步google-ai-studio-快速上手">第 5 步：Google AI Studio 快速上手</a></li><li class="depth-2"><a href="#1-在-playground-做原型与超长文档分析" data-for="1-在-playground-做原型与超长文档分析">1. 在 Playground 做原型与超长文档分析</a></li><li class="depth-2"><a href="#2-创建并管理-gemini_api_key" data-for="2-创建并管理-gemini_api_key">2. 创建并管理 GEMINI_API_KEY</a></li><li class="depth-1"><a href="#第-6-步验证安装" data-for="第-6-步验证安装">第 6 步：验证安装</a></li><li class="depth-1"><a href="#常见问题" data-for="常见问题">常见问题</a></li><li class="depth-1"><a href="#练习任务" data-for="练习任务">练习任务</a></li><li class="depth-1"><a href="#验收清单" data-for="验收清单">验收清单</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>反向链接</h3><ul id="list-0" class="overflow"><li><a href="../appendix/b_常见问题faq" class="internal">B_常见问题FAQ</a></li><li><a href="../section10/00_agent基础与接口知识" class="internal">00_agent基础与接口知识</a></li><li><a href="../section15/02_antigravity网络代理与多接口接入" class="internal">02_antigravity网络代理与多接口接入</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v5.0.0</a> © 2027</p><ul><li><a href="https://github.com/FDscend/obsidian_tutorial">FDscend/obsidian_tutorial</a></li></ul></footer></div></div></body><script src="../static/resource-after-e13fffa1.js" type="application/javascript" data-persist="true"></script><script src="../static/resource-after-8b336f9a.js" type="application/javascript" data-persist="true"></script><script src="../static/resource-after-5eb75950.js" type="module" data-persist="true"></script><script src="../static/resource-after-07485a98.js" type="application/javascript" data-persist="true"></script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../postscript-3522014a.js" type="module" data-persist="true"></script></html>
