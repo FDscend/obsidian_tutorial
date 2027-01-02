@@ -105,6 +105,12 @@ description: "从零开始的 Obsidian 笔记与发布教程"
 - [[section14/01_codex在vscode中的安装与配置|Codex 在 VS Code 中的安装与配置]]
 - [[section14/02_codex网络代理与第三方网关接入|Codex 网络代理与第三方网关接入]]
 
+### Gemini 与 Google Antigravity
+
+- [[section15/00_gemini与antigravity总览与订阅说明|Gemini 与 Google Antigravity 总览与订阅说明]]
+- [[section15/01_antigravity与ai_studio安装与配置|Google Antigravity 与 AI Studio 安装与配置]]
+- [[section15/02_antigravity网络代理与多接口接入|Antigravity 网络代理与多接口接入]]
+
 ### 附录
 
 - [[appendix/A_术语表|术语表]]
